@@ -273,7 +273,7 @@ chardet                                                       5.2.0             
 coreutils                                                     9.4-3ubuntu6.3                         deb                          
 cron                                                          3.0pl1-184ubuntu2                      deb                          
 cron-daemon-common                                            3.0pl1-184ubuntu2                      deb                          
-curl                                                          8.5.0-2ubuntu10.16                     deb                          
+curl                                                          8.5.0-2ubuntu10.17                     deb                          
 dash                                                          0.5.12-6ubuntu5                        deb                          
 dbus                                                          1.14.10-4ubuntu4.2                     deb                          
 dbus-bin                                                      1.14.10-4ubuntu4.2                     deb                          
@@ -324,9 +324,9 @@ hostname                                                      3.23+nmu2ubuntu2  
 init-system-helpers                                           1.66ubuntu1                            deb                          
 iso-codes                                                     4.16.0-1                               deb                          
 jose-jwt                                                      5.3.0                                  dotnet     (+13 duplicates)  
-jq                                                            1.7.1-3ubuntu0.24.04.3                 deb                          
+jq                                                            1.7.1-3ubuntu0.24.04.4                 deb                          
 keyboxd                                                       2.4.4-2ubuntu17.7                      deb                          
-krb5-locales                                                  1.20.1-6ubuntu2.12                     deb                          
+krb5-locales                                                  1.20.1-6ubuntu2.13                     deb                          
 libacl1                                                       2.3.2-1build1.1                        deb                          
 libapparmor1                                                  4.0.1really4.0.1-0ubuntu0.24.04.9      deb                          
 libapt-pkg6.0t64                                              2.8.4ubuntu0.1                         deb                          
@@ -344,11 +344,11 @@ libcap-ng0                                                    0.8.4-2build2     
 libcap2                                                       1:2.66-5ubuntu2.4                      deb                          
 libcom-err2                                                   1.47.0-2.4~exp1ubuntu4.1               deb                          
 libcrypt1                                                     1:4.4.36-4build1                       deb                          
-libcurl4t64                                                   8.5.0-2ubuntu10.16                     deb                          
+libcurl4t64                                                   8.5.0-2ubuntu10.17                     deb                          
 libdb5.3t64                                                   5.3.28+dfsg2-7                         deb                          
 libdbus-1-3                                                   1.14.10-4ubuntu4.2                     deb                          
 libdebconfclient0                                             0.271ubuntu3                           deb                          
-libexpat1                                                     2.6.1-2ubuntu0.9                       deb                          
+libexpat1                                                     2.6.1-2ubuntu0.10                      deb                          
 libext2fs2t64                                                 1.47.0-2.4~exp1ubuntu4.1               deb                          
 libffi8                                                       3.4.6-1build1                          deb                          
 libfontenc1                                                   1:1.1.8-1build1                        deb                          
@@ -361,16 +361,16 @@ libglib2.0-data                                               2.80.0-6ubuntu3.10
 libgmp10                                                      2:6.3.0+dfsg-2ubuntu6.1                deb                          
 libgnutls30t64                                                3.8.3-1.1ubuntu3.6                     deb                          
 libgpg-error0                                                 1.47-3build2.1                         deb                          
-libgssapi-krb5-2                                              1.20.1-6ubuntu2.12                     deb                          
+libgssapi-krb5-2                                              1.20.1-6ubuntu2.13                     deb                          
 libhogweed6t64                                                3.9.1-2.2build1.1                      deb                          
 libicu74                                                      74.2-1ubuntu3.3                        deb                          
 libidn2-0                                                     2.3.7-2build1.1                        deb                          
-libjq1                                                        1.7.1-3ubuntu0.24.04.3                 deb                          
+libjq1                                                        1.7.1-3ubuntu0.24.04.4                 deb                          
 libjson-c5                                                    0.17-1build1                           deb                          
-libk5crypto3                                                  1.20.1-6ubuntu2.12                     deb                          
+libk5crypto3                                                  1.20.1-6ubuntu2.13                     deb                          
 libkeyutils1                                                  1.6.3-3build1                          deb                          
-libkrb5-3                                                     1.20.1-6ubuntu2.12                     deb                          
-libkrb5support0                                               1.20.1-6ubuntu2.12                     deb                          
+libkrb5-3                                                     1.20.1-6ubuntu2.13                     deb                          
+libkrb5support0                                               1.20.1-6ubuntu2.13                     deb                          
 libksba8                                                      1.6.6-1build1                          deb                          
 libldap-common                                                2.6.10+dfsg-0ubuntu0.24.04.1           deb                          
 libldap2                                                      2.6.10+dfsg-0ubuntu0.24.04.1           deb                          
@@ -423,7 +423,7 @@ libxxhash0                                                    0.8.2-2build1     
 libyaml-0-2                                                   0.2.5-1build1                          deb                          
 libzstd1                                                      1.5.5+dfsg2-2ubuntu0.1                 deb                          
 locales                                                       2.39-0ubuntu8.13                       deb                          
-login                                                         1:4.13+dfsg1-4ubuntu3.2                deb                          
+login                                                         1:4.13+dfsg1-4ubuntu3.4                deb                          
 logsave                                                       1.47.0-2.4~exp1ubuntu4.1               deb                          
 lsb-release                                                   12.0-2                                 deb                          
 mawk                                                          1.3.4.20240123-1build1                 deb                          
@@ -434,9 +434,9 @@ ncurses-bin                                                   6.4+20240113-1ubun
 netbase                                                       6.4                                    deb                          
 netcat-openbsd                                                1.226-1ubuntu2                         deb                          
 openssl                                                       3.0.13-0ubuntu3.18                     deb                          
-passwd                                                        1:4.13+dfsg1-4ubuntu3.2                deb                          
+passwd                                                        1:4.13+dfsg1-4ubuntu3.4                deb                          
 patch                                                         2.7.6-7ubuntu0.24.04.2                 deb                          
-perl-base                                                     5.38.2-3.2ubuntu0.8                    deb                          
+perl-base                                                     5.38.2-3.2ubuntu0.9                    deb                          
 pinentry-curses                                               1.2.1-3ubuntu5                         deb                          
 procps                                                        2:4.0.4-4ubuntu3.3                     deb                          
 publicsuffix                                                  20231001.0357-0.1                      deb                          
