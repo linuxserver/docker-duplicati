@@ -1,5 +1,5 @@
 NAME                                                          VERSION                                TYPE                        
-@duplicati/ngclient                                           0.0.258                                npm                          
+@duplicati/ngclient                                           0.0.260                                npm                          
 AWSSDK.Core                                                   4.0.100.5                              dotnet     (+13 duplicates)  
 AWSSDK.IdentityManagement                                     4.0.100.4                              dotnet     (+13 duplicates)  
 AWSSDK.S3                                                     4.0.100.3                              dotnet     (+13 duplicates)  
@@ -8,8 +8,8 @@ AWSSDK.SecretsManager.Caching                                 2.0.0             
 AWSSDK.SecurityToken                                          4.0.100.4                              dotnet     (+13 duplicates)  
 Aliyun.OSS.SDK.NetCore                                        2.14.1                                 dotnet     (+13 duplicates)  
 AlphaVSS                                                      2.0.3                                  dotnet     (+14 duplicates)  
-Artalk.Xmpp                                                   1.0.5                                  dotnet     (+7 duplicates)   
-AutoTune                                                      2.4.2.1-Beta-20261216                  dotnet                       
+Artalk.Xmpp                                                   2.20.3                                 dotnet     (+7 duplicates)   
+AutoTune                                                      2.4.2.2-Beta-20261230                  dotnet                       
 Avalonia                                                      12.2.1                                 dotnet                       
 Avalonia.Desktop                                              12.2.1                                 dotnet                       
 Avalonia.FreeDesktop                                          12.2.1                                 dotnet                       
@@ -29,114 +29,114 @@ Azure.Storage.Common                                          12.28.0           
 BouncyCastle.Cryptography                                     2.7.0                                  dotnet     (+16 duplicates)  
 CoCoL                                                         1.8.4                                  dotnet     (+9 duplicates)   
 DnsClient                                                     1.8.0                                  dotnet     (+7 duplicates)   
-Duplicati.Agent.Implementation                                2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.Agent.Implementation.Reference                      2.4.2.1                                dotnet                       
-Duplicati.CommandLine                                         2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.AutoTuneTool                            2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.AutoUpdater                             2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.BackendTester                           2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.BackendTester.Implementation            2.4.2.1-Beta-20261216                  dotnet     (+7 duplicates)   
-Duplicati.CommandLine.BackendTester.Implementation.Reference  2.4.2.1                                dotnet     (+7 duplicates)   
-Duplicati.CommandLine.BackendTool                             2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.BackendTool.Implementation              2.4.2.1-Beta-20261216                  dotnet     (+7 duplicates)   
-Duplicati.CommandLine.BackendTool.Implementation.Reference    2.4.2.1                                dotnet     (+7 duplicates)   
-Duplicati.CommandLine.ConfigureTool                           2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.ConfigureTool.Implementation            2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.ConfigureTool.Implementation.Reference  2.4.2.1                                dotnet                       
-Duplicati.CommandLine.DatabaseTool                            2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.DatabaseTool.Implementation             2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.DatabaseTool.Implementation.Reference   2.4.2.1                                dotnet                       
-Duplicati.CommandLine.Implementation                          2.4.2.1-Beta-20261216                  dotnet     (+6 duplicates)   
-Duplicati.CommandLine.Implementation.Reference                2.4.2.1                                dotnet     (+6 duplicates)   
-Duplicati.CommandLine.RecoveryTool                            2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.RecoveryTool.Implementation             2.4.2.1-Beta-20261216                  dotnet     (+7 duplicates)   
-Duplicati.CommandLine.RecoveryTool.Implementation.Reference   2.4.2.1                                dotnet     (+7 duplicates)   
-Duplicati.CommandLine.SecretTool                              2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.SecretTool.Implementation               2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.SecretTool.Implementation.Reference     2.4.2.1                                dotnet                       
-Duplicati.CommandLine.ServerUtil                              2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.ServerUtil.Implementation               2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.ServerUtil.Implementation.Reference     2.4.2.1                                dotnet                       
-Duplicati.CommandLine.SharpAESCrypt                           2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.Snapshots                               2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.SourceTool                              2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.SourceTool.Implementation               2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.CommandLine.SourceTool.Implementation.Reference     2.4.2.1                                dotnet                       
-Duplicati.CommandLine.SyncTool                                2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.GUI.TrayIcon                                        2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.GUI.TrayIcon.Implementation                         2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.GUI.TrayIcon.Implementation.Reference               2.4.2.1                                dotnet                       
-Duplicati.Library.AutoUpdater                                 2.4.2.1-Beta-20261216                  dotnet     (+15 duplicates)  
-Duplicati.Library.Backend.AliyunOSS                           2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.AzureBlob                           2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.Backblaze                           2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.Box                                 2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.DrimeCloud                          2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.Dropbox                             2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.Duplicati                           2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.FTP                                 2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.File                                2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.Filejump                            2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.Filen                               2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.GoogleServices                      2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.Idrivee2                            2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.Internxt                            2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.Jottacloud                          2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.Mega                                2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.OneDrive                            2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.OpenStack                           2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.Rclone                              2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.S3                                  2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.SMB                                 2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.SSHv2                               2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.SharePoint                          2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.Storj                               2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.TahoeLAFS                           2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.TencentCOS                          2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.WEBDAV                              2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backend.pCloud                              2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Backends                                    2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Certificates                                2.4.2.1-Beta-20261216                  dotnet     (+4 duplicates)   
-Duplicati.Library.ChangeTracking                              2.4.2.1-Beta-20261216                  dotnet     (+5 duplicates)   
-Duplicati.Library.Common                                      2.4.2.1-Beta-20261216                  dotnet     (+16 duplicates)  
-Duplicati.Library.Compression                                 2.4.2.1-Beta-20261216                  dotnet     (+15 duplicates)  
-Duplicati.Library.Crashlog                                    2.4.2.1-Beta-20261216                  dotnet     (+16 duplicates)  
-Duplicati.Library.DynamicLoader                               2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Encryption                                  2.4.2.1-Beta-20261216                  dotnet     (+14 duplicates)  
-Duplicati.Library.Interface                                   2.4.2.1-Beta-20261216                  dotnet     (+16 duplicates)  
-Duplicati.Library.Localization                                2.4.2.1-Beta-20261216                  dotnet     (+16 duplicates)  
-Duplicati.Library.Logging                                     2.4.2.1-Beta-20261216                  dotnet     (+16 duplicates)  
-Duplicati.Library.Main                                        2.4.2.1-Beta-20261216                  dotnet     (+9 duplicates)   
-Duplicati.Library.Modules.Builtin                             2.4.2.1-Beta-20261216                  dotnet     (+7 duplicates)   
-Duplicati.Library.OAuthHelper                                 2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Parity                                      2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.RemoteControl                               2.4.2.1-Beta-20261216                  dotnet     (+4 duplicates)   
-Duplicati.Library.RestAPI                                     2.4.2.1-Beta-20261216                  dotnet     (+5 duplicates)   
-Duplicati.Library.ResultSerialization                         2.4.2.1-Beta-20261216                  dotnet     (+10 duplicates)  
-Duplicati.Library.SecretProvider                              2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.Snapshots                                   2.4.2.1-Beta-20261216                  dotnet     (+14 duplicates)  
-Duplicati.Library.SourceProvider.Builtin                      2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.SourceProvider.DiskImage                    2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.SourceProviders                             2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Library.UsageReporter                               2.4.2.1-Beta-20261216                  dotnet     (+9 duplicates)   
-Duplicati.Library.Utility                                     2.4.2.1-Beta-20261216                  dotnet     (+16 duplicates)  
-Duplicati.License                                             2.4.2.1-Beta-20261216                  dotnet     (+15 duplicates)  
-Duplicati.PackageRef                                          2.4.2.1-Beta-20261216                  dotnet     (+16 duplicates)  
-Duplicati.Proprietary.GoogleWorkspace                         2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Proprietary.LicenseChecker                          2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Proprietary.LoaderHelper                            2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Proprietary.Office365                               2.4.2.1-Beta-20261216                  dotnet     (+13 duplicates)  
-Duplicati.Server                                              2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.Server.Implementation                               2.4.2.1-Beta-20261216                  dotnet     (+4 duplicates)   
-Duplicati.Server.Implementation.Reference                     2.4.2.1                                dotnet     (+4 duplicates)   
-Duplicati.Server.Serialization                                2.4.2.1-Beta-20261216                  dotnet     (+5 duplicates)   
-Duplicati.Service                                             2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.Service.Implementation                              2.4.2.1-Beta-20261216                  dotnet                       
-Duplicati.Service.Implementation.Reference                    2.4.2.1                                dotnet                       
-Duplicati.StreamUtil                                          1.1.0                                  dotnet     (+16 duplicates)  
-Duplicati.Tools                                               2.4.2.1-Beta-20261216                  dotnet     (+6 duplicates)   
-Duplicati.WebserverCore                                       2.4.2.1-Beta-20261216                  dotnet     (+4 duplicates)   
-FluentFTP                                                     54.2.1                                 dotnet     (+13 duplicates)  
+Duplicati.Agent.Implementation                                2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.Agent.Implementation.Reference                      2.4.2.2                                dotnet                       
+Duplicati.CommandLine                                         2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.AutoTuneTool                            2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.AutoUpdater                             2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.BackendTester                           2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.BackendTester.Implementation            2.4.2.2-Beta-20261230                  dotnet     (+7 duplicates)   
+Duplicati.CommandLine.BackendTester.Implementation.Reference  2.4.2.2                                dotnet     (+7 duplicates)   
+Duplicati.CommandLine.BackendTool                             2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.BackendTool.Implementation              2.4.2.2-Beta-20261230                  dotnet     (+7 duplicates)   
+Duplicati.CommandLine.BackendTool.Implementation.Reference    2.4.2.2                                dotnet     (+7 duplicates)   
+Duplicati.CommandLine.ConfigureTool                           2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.ConfigureTool.Implementation            2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.ConfigureTool.Implementation.Reference  2.4.2.2                                dotnet                       
+Duplicati.CommandLine.DatabaseTool                            2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.DatabaseTool.Implementation             2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.DatabaseTool.Implementation.Reference   2.4.2.2                                dotnet                       
+Duplicati.CommandLine.Implementation                          2.4.2.2-Beta-20261230                  dotnet     (+6 duplicates)   
+Duplicati.CommandLine.Implementation.Reference                2.4.2.2                                dotnet     (+6 duplicates)   
+Duplicati.CommandLine.RecoveryTool                            2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.RecoveryTool.Implementation             2.4.2.2-Beta-20261230                  dotnet     (+7 duplicates)   
+Duplicati.CommandLine.RecoveryTool.Implementation.Reference   2.4.2.2                                dotnet     (+7 duplicates)   
+Duplicati.CommandLine.SecretTool                              2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.SecretTool.Implementation               2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.SecretTool.Implementation.Reference     2.4.2.2                                dotnet                       
+Duplicati.CommandLine.ServerUtil                              2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.ServerUtil.Implementation               2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.ServerUtil.Implementation.Reference     2.4.2.2                                dotnet                       
+Duplicati.CommandLine.SharpAESCrypt                           2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.Snapshots                               2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.SourceTool                              2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.SourceTool.Implementation               2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.CommandLine.SourceTool.Implementation.Reference     2.4.2.2                                dotnet                       
+Duplicati.CommandLine.SyncTool                                2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.GUI.TrayIcon                                        2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.GUI.TrayIcon.Implementation                         2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.GUI.TrayIcon.Implementation.Reference               2.4.2.2                                dotnet                       
+Duplicati.Library.AutoUpdater                                 2.4.2.2-Beta-20261230                  dotnet     (+15 duplicates)  
+Duplicati.Library.Backend.AliyunOSS                           2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.AzureBlob                           2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.Backblaze                           2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.Box                                 2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.DrimeCloud                          2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.Dropbox                             2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.Duplicati                           2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.FTP                                 2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.File                                2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.Filejump                            2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.Filen                               2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.GoogleServices                      2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.Idrivee2                            2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.Internxt                            2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.Jottacloud                          2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.Mega                                2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.OneDrive                            2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.OpenStack                           2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.Rclone                              2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.S3                                  2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.SMB                                 2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.SSHv2                               2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.SharePoint                          2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.Storj                               2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.TahoeLAFS                           2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.TencentCOS                          2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.WEBDAV                              2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backend.pCloud                              2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Backends                                    2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Certificates                                2.4.2.2-Beta-20261230                  dotnet     (+4 duplicates)   
+Duplicati.Library.ChangeTracking                              2.4.2.2-Beta-20261230                  dotnet     (+5 duplicates)   
+Duplicati.Library.Common                                      2.4.2.2-Beta-20261230                  dotnet     (+16 duplicates)  
+Duplicati.Library.Compression                                 2.4.2.2-Beta-20261230                  dotnet     (+15 duplicates)  
+Duplicati.Library.Crashlog                                    2.4.2.2-Beta-20261230                  dotnet     (+16 duplicates)  
+Duplicati.Library.DynamicLoader                               2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Encryption                                  2.4.2.2-Beta-20261230                  dotnet     (+14 duplicates)  
+Duplicati.Library.Interface                                   2.4.2.2-Beta-20261230                  dotnet     (+16 duplicates)  
+Duplicati.Library.Localization                                2.4.2.2-Beta-20261230                  dotnet     (+16 duplicates)  
+Duplicati.Library.Logging                                     2.4.2.2-Beta-20261230                  dotnet     (+16 duplicates)  
+Duplicati.Library.Main                                        2.4.2.2-Beta-20261230                  dotnet     (+9 duplicates)   
+Duplicati.Library.Modules.Builtin                             2.4.2.2-Beta-20261230                  dotnet     (+7 duplicates)   
+Duplicati.Library.OAuthHelper                                 2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Parity                                      2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.RemoteControl                               2.4.2.2-Beta-20261230                  dotnet     (+4 duplicates)   
+Duplicati.Library.RestAPI                                     2.4.2.2-Beta-20261230                  dotnet     (+5 duplicates)   
+Duplicati.Library.ResultSerialization                         2.4.2.2-Beta-20261230                  dotnet     (+10 duplicates)  
+Duplicati.Library.SecretProvider                              2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.Snapshots                                   2.4.2.2-Beta-20261230                  dotnet     (+14 duplicates)  
+Duplicati.Library.SourceProvider.Builtin                      2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.SourceProvider.DiskImage                    2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.SourceProviders                             2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Library.UsageReporter                               2.4.2.2-Beta-20261230                  dotnet     (+9 duplicates)   
+Duplicati.Library.Utility                                     2.4.2.2-Beta-20261230                  dotnet     (+16 duplicates)  
+Duplicati.License                                             2.4.2.2-Beta-20261230                  dotnet     (+15 duplicates)  
+Duplicati.PackageRef                                          2.4.2.2-Beta-20261230                  dotnet     (+16 duplicates)  
+Duplicati.Proprietary.GoogleWorkspace                         2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Proprietary.LicenseChecker                          2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Proprietary.LoaderHelper                            2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Proprietary.Office365                               2.4.2.2-Beta-20261230                  dotnet     (+13 duplicates)  
+Duplicati.Server                                              2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.Server.Implementation                               2.4.2.2-Beta-20261230                  dotnet     (+4 duplicates)   
+Duplicati.Server.Implementation.Reference                     2.4.2.2                                dotnet     (+4 duplicates)   
+Duplicati.Server.Serialization                                2.4.2.2-Beta-20261230                  dotnet     (+5 duplicates)   
+Duplicati.Service                                             2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.Service.Implementation                              2.4.2.2-Beta-20261230                  dotnet                       
+Duplicati.Service.Implementation.Reference                    2.4.2.2                                dotnet                       
+Duplicati.StreamUtil                                          1.2.0                                  dotnet     (+16 duplicates)  
+Duplicati.Tools                                               2.4.2.2-Beta-20261230                  dotnet     (+6 duplicates)   
+Duplicati.WebserverCore                                       2.4.2.2-Beta-20261230                  dotnet     (+4 duplicates)   
+FluentFTP                                                     55.1.0                                 dotnet     (+13 duplicates)  
 FluentFTP.BouncyCastle                                        1.0.0                                  dotnet     (+13 duplicates)  
 Google.Api.CommonProtos                                       2.17.0                                 dotnet     (+13 duplicates)  
 Google.Api.Gax                                                4.13.1                                 dotnet     (+13 duplicates)  
@@ -155,7 +155,8 @@ Google.Apis.PeopleService.v1                                  1.78.0.3973       
 Google.Apis.Tasks.v1                                          1.79.0.4352                            dotnet     (+13 duplicates)  
 Google.Cloud.Iam.V1                                           3.5.0                                  dotnet     (+13 duplicates)  
 Google.Cloud.Location                                         2.4.0                                  dotnet     (+13 duplicates)  
-Google.Cloud.SecretManager.V1                                 2.8.0                                  dotnet     (+13 duplicates)  
+Google.Cloud.SecretManager.V1                                 3.1.0                                  dotnet     (+13 duplicates)  
+Google.LongRunning                                            3.5.0                                  dotnet     (+13 duplicates)  
 Google.Protobuf                                               3.31.1                                 dotnet     (+13 duplicates)  
 Grpc.Auth                                                     2.71.0                                 dotnet     (+13 duplicates)  
 Grpc.Core.Api                                                 2.71.0                                 dotnet     (+13 duplicates)  
@@ -165,11 +166,11 @@ Handlebars.Net                                                2.5.0             
 HarfBuzzSharp                                                 8.3.1.3                                dotnet                       
 HarfBuzzSharp.NativeAssets.Linux                              8.3.1.3                                dotnet                       
 JsonSignature                                                 1.0.0                                  dotnet     (+15 duplicates)  
-MailKit                                                       4.18.2                                 dotnet     (+7 duplicates)   
+MailKit                                                       5.1.1                                  dotnet     (+13 duplicates)  
 MegaApiClient                                                 1.11.0                                 dotnet     (+13 duplicates)  
 MessagePack                                                   2.5.307                                dotnet     (+9 duplicates)   
 MessagePack.Annotations                                       2.5.307                                dotnet     (+9 duplicates)   
-Meziantou.Framework.Win32.CredentialManager                   1.7.18                                 dotnet     (+13 duplicates)  
+Meziantou.Framework.Win32.CredentialManager                   3.0.14                                 dotnet     (+13 duplicates)  
 MicroCom.Runtime                                              0.11.7                                 dotnet                       
 Microsoft.AspNetCore.Authentication.JwtBearer                 10.0.16                                dotnet     (+4 duplicates)   
 Microsoft.Bcl.AsyncInterfaces                                 10.0.3                                 dotnet     (+13 duplicates)  
@@ -206,11 +207,13 @@ Microsoft.IdentityModel.Tokens                                8.25.0            
 Microsoft.Management.Infrastructure                           3.0.0                                  dotnet     (+16 duplicates)  
 Microsoft.Management.Infrastructure.Runtime.Unix              3.0.0                                  dotnet     (+16 duplicates)  
 Microsoft.NET.StringTools                                     17.6.3                                 dotnet     (+9 duplicates)   
-Microsoft.OpenApi                                             2.7.5                                  dotnet     (+4 duplicates)   
+Microsoft.OpenApi                                             3.11.0                                 dotnet     (+4 duplicates)   
 Microsoft.VisualStudio.Threading.Only                         18.7.23                                dotnet     (+9 duplicates)   
 Microsoft.VisualStudio.Validation                             17.13.22                               dotnet     (+9 duplicates)   
 Microsoft.Win32.SystemEvents                                  10.0.16                                dotnet     (+14 duplicates)  
-MimeKit                                                       4.18.2                                 dotnet     (+13 duplicates)  
+MimeKit                                                       5.1.1                                  dotnet     (+13 duplicates)  
+MimeKit.Core                                                  5.1.1                                  dotnet     (+13 duplicates)  
+MimeKit.Cryptography                                          5.1.1                                  dotnet     (+13 duplicates)  
 ModelContextProtocol                                          2.4.0                                  dotnet     (+4 duplicates)   
 ModelContextProtocol.AspNetCore                               2.4.0                                  dotnet     (+4 duplicates)   
 ModelContextProtocol.Core                                     2.4.0                                  dotnet     (+4 duplicates)   
@@ -221,35 +224,35 @@ Nerdbank.Streams                                              2.13.16           
 Newtonsoft.Json                                               13.0.4                                 dotnet     (+16 duplicates)  
 Otp.NET                                                       1.4.1                                  dotnet     (+13 duplicates)  
 PolyType                                                      1.4.1                                  dotnet     (+9 duplicates)   
-RemoteSynchronization                                         2.4.2.1-Beta-20261216                  dotnet                       
+RemoteSynchronization                                         2.4.2.2-Beta-20261230                  dotnet                       
 RumpSharp                                                     1.0.1                                  dotnet                       
 SMBLibrary                                                    1.5.8.1                                dotnet     (+13 duplicates)  
 SMBLibrary.Win32                                              1.5.8                                  dotnet     (+13 duplicates)  
 SQLite                                                        3.55.0                                 dotnet     (+13 duplicates)  
-SQLiteHelper                                                  2.4.2.1-Beta-20261216                  dotnet     (+10 duplicates)  
-SQLiteHelper.Reference                                        2.4.2.1                                dotnet     (+10 duplicates)  
+SQLiteHelper                                                  2.4.2.2-Beta-20261230                  dotnet     (+10 duplicates)  
+SQLiteHelper.Reference                                        2.4.2.2                                dotnet     (+10 duplicates)  
 SQLitePCLRaw.bundle_e_sqlite3                                 3.0.5                                  dotnet     (+13 duplicates)  
 SQLitePCLRaw.config.e_sqlite3                                 3.0.5                                  dotnet     (+13 duplicates)  
 SQLitePCLRaw.core                                             3.0.5                                  dotnet     (+13 duplicates)  
 SQLitePCLRaw.provider.e_sqlite3                               3.0.5                                  dotnet     (+13 duplicates)  
 SSH.NET                                                       2026.0.1                               dotnet     (+13 duplicates)  
 SharePointPnP.Client                                          16.1.0.0                               dotnet     (+13 duplicates)  
-SharpAESCrypt                                                 3.0.0                                  dotnet     (+14 duplicates)  
+SharpAESCrypt                                                 3.0.1                                  dotnet     (+14 duplicates)  
 SharpCompress                                                 0.50.12                                dotnet     (+15 duplicates)  
 SkiaSharp                                                     3.119.4                                dotnet                       
 SkiaSharp.NativeAssets.Linux                                  3.119.4                                dotnet                       
 SourceGear.sqlite3                                            3.53.3                                 dotnet     (+13 duplicates)  
-SshNet.Agent                                                  2024.2.0.1                             dotnet     (+13 duplicates)  
+SshNet.Agent                                                  2026.0.0                               dotnet     (+13 duplicates)  
 StreamJsonRpc                                                 2.26.154                               dotnet     (+9 duplicates)   
-Swashbuckle.AspNetCore                                        10.3.1                                 dotnet     (+4 duplicates)   
-Swashbuckle.AspNetCore.Swagger                                10.3.1                                 dotnet     (+4 duplicates)   
-Swashbuckle.AspNetCore.SwaggerGen                             10.3.1                                 dotnet     (+4 duplicates)   
-Swashbuckle.AspNetCore.SwaggerUI                              10.3.1                                 dotnet     (+4 duplicates)   
+Swashbuckle.AspNetCore                                        11.0.1                                 dotnet     (+4 duplicates)   
+Swashbuckle.AspNetCore.Swagger                                11.0.1                                 dotnet     (+4 duplicates)   
+Swashbuckle.AspNetCore.SwaggerGen                             11.0.1                                 dotnet     (+4 duplicates)   
+Swashbuckle.AspNetCore.SwaggerUI                              11.0.1                                 dotnet     (+4 duplicates)   
 System.ClientModel                                            1.11.0                                 dotnet     (+13 duplicates)  
 System.CodeDom                                                7.0.0                                  dotnet     (+13 duplicates)  
-System.CommandLine                                            2.0.16                                 dotnet     (+16 duplicates)  
+System.CommandLine                                            3.0.1                                  dotnet     (+16 duplicates)  
 System.Diagnostics.EventLog                                   10.0.16                                dotnet     (+4 duplicates)   
-System.Drawing.Common                                         10.0.16                                dotnet     (+7 duplicates)   
+System.Drawing.Common                                         10.0.16                                dotnet     (+4 duplicates)   
 System.IO.Hashing                                             10.0.16                                dotnet     (+13 duplicates)  
 System.IdentityModel.Tokens.Jwt                               8.25.0                                 dotnet     (+4 duplicates)   
 System.Management                                             7.0.2                                  dotnet     (+13 duplicates)  
@@ -258,7 +261,7 @@ System.Reactive                                               6.1.0             
 System.Security.Cryptography.Pkcs                             10.0.16                                dotnet     (+13 duplicates)  
 System.Security.Cryptography.ProtectedData                    4.5.0                                  dotnet     (+13 duplicates)  
 Tencent.QCloud.Cos.Sdk                                        5.4.11                                 dotnet     (+13 duplicates)  
-TestDataGenerator                                             2.4.2.1-Beta-20261216                  dotnet                       
+TestDataGenerator                                             2.4.2.2-Beta-20261230                  dotnet                       
 Tmds.DBus.Protocol                                            0.94.2                                 dotnet     (+13 duplicates)  
 Vanara.Core                                                   5.0.8                                  dotnet     (+13 duplicates)  
 Vanara.PInvoke.Kernel32                                       5.0.8                                  dotnet     (+13 duplicates)  
@@ -279,7 +282,7 @@ chardet                                                       5.2.0             
 coreutils                                                     9.4-3ubuntu6.3                         deb                          
 cron                                                          3.0pl1-184ubuntu2                      deb                          
 cron-daemon-common                                            3.0pl1-184ubuntu2                      deb                          
-curl                                                          8.5.0-2ubuntu10.17                     deb                          
+curl                                                          8.5.0-2ubuntu10.18                     deb                          
 dash                                                          0.5.12-6ubuntu5                        deb                          
 dbus                                                          1.14.10-4ubuntu4.2                     deb                          
 dbus-bin                                                      1.14.10-4ubuntu4.2                     deb                          
@@ -345,13 +348,13 @@ libblkid1                                                     2.39.3-9ubuntu6.7 
 libbrotli1                                                    1.1.0-2ubuntu0.1                       deb                          
 libbsd0                                                       0.12.1-1build1.1                       deb                          
 libbz2-1.0                                                    1.0.8-5.1ubuntu0.1                     deb                          
-libc-bin                                                      2.39-0ubuntu8.13                       deb                          
-libc6                                                         2.39-0ubuntu8.13                       deb                          
+libc-bin                                                      2.39-0ubuntu8.14                       deb                          
+libc6                                                         2.39-0ubuntu8.14                       deb                          
 libcap-ng0                                                    0.8.4-2build2                          deb                          
 libcap2                                                       1:2.66-5ubuntu2.4                      deb                          
 libcom-err2                                                   1.47.0-2.4~exp1ubuntu4.1               deb                          
 libcrypt1                                                     1:4.4.36-4build1                       deb                          
-libcurl4t64                                                   8.5.0-2ubuntu10.17                     deb                          
+libcurl4t64                                                   8.5.0-2ubuntu10.18                     deb                          
 libdb5.3t64                                                   5.3.28+dfsg2-7                         deb                          
 libdbus-1-3                                                   1.14.10-4ubuntu4.2                     deb                          
 libdebconfclient0                                             0.271ubuntu3                           deb                          
@@ -414,7 +417,7 @@ libsemanage-common                                            3.5-1build5       
 libsemanage2                                                  3.5-1build5                            deb                          
 libsepol2                                                     3.5-2build1                            deb                          
 libsmartcols1                                                 2.39.3-9ubuntu6.7                      deb                          
-libsqlite3-0                                                  3.45.1-1ubuntu2.12                     deb                          
+libsqlite3-0                                                  3.45.1-1ubuntu2.15                     deb                          
 libss2                                                        1.47.0-2.4~exp1ubuntu4.1               deb                          
 libssh-4                                                      0.10.6-2ubuntu0.6                      deb                          
 libssl3t64                                                    3.0.13-0ubuntu3.18                     deb                          
@@ -429,7 +432,7 @@ libxml2                                                       2.9.14+dfsg-1.3ubu
 libxxhash0                                                    0.8.2-2build1                          deb                          
 libyaml-0-2                                                   0.2.5-1build1                          deb                          
 libzstd1                                                      1.5.5+dfsg2-2ubuntu0.1                 deb                          
-locales                                                       2.39-0ubuntu8.13                       deb                          
+locales                                                       2.39-0ubuntu8.14                       deb                          
 login                                                         1:4.13+dfsg1-4ubuntu3.4                deb                          
 logsave                                                       1.47.0-2.4~exp1ubuntu4.1               deb                          
 lsb-release                                                   12.0-2                                 deb                          
